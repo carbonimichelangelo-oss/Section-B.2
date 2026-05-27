@@ -1,0 +1,10 @@
+C:\Users\carbo\source\repos\Section B.2\Section B.2\bin\Debug\Section B.2.exe.config
+C:\Users\carbo\source\repos\Section B.2\Section B.2\bin\Debug\Section B.2.exe
+C:\Users\carbo\source\repos\Section B.2\Section B.2\bin\Debug\Section B.2.pdb
+C:\Users\carbo\source\repos\Section B.2\Section B.2\obj\Debug\Section B.2.csproj.AssemblyReference.cache
+C:\Users\carbo\source\repos\Section B.2\Section B.2\obj\Debug\Section_B._2.Form1.resources
+C:\Users\carbo\source\repos\Section B.2\Section B.2\obj\Debug\Section_B._2.Properties.Resources.resources
+C:\Users\carbo\source\repos\Section B.2\Section B.2\obj\Debug\Section B.2.csproj.GenerateResource.cache
+C:\Users\carbo\source\repos\Section B.2\Section B.2\obj\Debug\Section B.2.csproj.CoreCompileInputs.cache
+C:\Users\carbo\source\repos\Section B.2\Section B.2\obj\Debug\Section B.2.exe
+C:\Users\carbo\source\repos\Section B.2\Section B.2\obj\Debug\Section B.2.pdb
